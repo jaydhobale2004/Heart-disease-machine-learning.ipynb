@@ -1,0 +1,48 @@
+
+--- Logistic Regression ---
+Accuracy Score: 0.8043478260869565
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.77      0.78      0.78       120
+           1       0.83      0.82      0.83       156
+
+    accuracy                           0.80       276
+   macro avg       0.80      0.80      0.80       276
+weighted avg       0.80      0.80      0.80       276
+
+Confusion Matrix:
+ [[ 94  26]
+ [ 28 128]]
+
+--- Random Forest ---
+Accuracy Score: 0.8188405797101449
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.78      0.81      0.80       120
+           1       0.85      0.83      0.84       156
+
+    accuracy                           0.82       276
+   macro avg       0.82      0.82      0.82       276
+weighted avg       0.82      0.82      0.82       276
+
+Confusion Matrix:
+ [[ 97  23]
+ [ 27 129]]
+
+--- SVM ---
+Accuracy Score: 0.7355072463768116
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.69      0.72      0.70       120
+           1       0.78      0.74      0.76       156
+
+    accuracy                           0.74       276
+   macro avg       0.73      0.73      0.73       276
+weighted avg       0.74      0.74      0.74       276
+
+Confusion Matrix:
+ [[ 87  33]
+ [ 40 116]]
